@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -56,7 +56,7 @@ internal const val MODERN_JSON = """
   "id": "modern",
   "name": "Modern",
   "version": "1.0.0",
-  "author": "Spotube Team",
+  "author": "Super Song Team",
   "description": "Neutral, flat and minimal.",
 
   "parameters": {

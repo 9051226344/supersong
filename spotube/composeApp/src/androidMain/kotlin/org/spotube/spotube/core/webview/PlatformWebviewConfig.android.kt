@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -29,7 +29,7 @@ actual fun platformWebviewConfig(webView: WebViewState, pluginId: String?) {
 
 actual suspend fun platformClearWebviewData(pluginId: String?) {
     if (pluginId == null) return
-    
+
     CookieManager.getInstance().removeAllCookies(null)
     CookieManager.getInstance().flush()
     WebStorage.getInstance().deleteAllData()

@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -159,7 +159,7 @@ private fun <P : Any> ThemeCompiler.compileSlot(slot: AppSlot<P>, base: AppTheme
 /** The look of an app with no theme; the `LocalAppComponents` default so previews and tests need no setup. */
 val DefaultAppThemeBase = AppThemeBase(MillenniumLightColors, AppDefaultTypography, AppDefaultShapes)
 
-/** Props of the active theme for in-house components; installed by `SpotubeTheme`. */
+/** Props of the active theme for in-house components; installed by `Super SongTheme`. */
 val LocalAppComponents = staticCompositionLocalOf { AppComponentThemes.defaults(DefaultAppThemeBase) }
 
 /** Reads precompiled slot props: `AppComponents[AppSlots.MediaCardRoot][AppState.Hovered]`. */

@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -113,7 +113,7 @@ data class GitHubResponse(val status: Int, val body: String, val etag: String?, 
 class GitHubClient(
     private val httpClient: HttpClient,
     private val store: GitHubCacheStore,
-    private val userAgent: String = "Spotube",
+    private val userAgent: String = "Super Song",
     private val clock: Clock = Clock.System,
 ) {
     private val logger = Logger.withTag("GitHubClient")

@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -45,7 +45,7 @@ class ThemeFontRenderingTest {
     private fun render(theme: LoadedTheme?, onFrame: (FontFamily?) -> Unit): ByteArray {
         var bytes = ByteArray(0)
         ImageComposeScene(300, 120) {
-            SpotubeTheme(UserSettings(theme = Theme.DARK), theme = theme) {
+            Super SongTheme(UserSettings(theme = Theme.DARK), theme = theme) {
                 val family = AppTheme.typography.bodyMedium.fontFamily
                 SideEffect { onFrame(family) }
                 BasicText("Hamburgefonstiv", style = AppTheme.typography.titleLarge)

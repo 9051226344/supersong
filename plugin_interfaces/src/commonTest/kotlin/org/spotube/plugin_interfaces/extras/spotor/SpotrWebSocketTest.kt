@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -137,7 +137,7 @@ class SpotrWebSocketTest {
             defaultUrl = "https://api.example.com"
             defaultHeaders {
                 set("Authorization", "Bearer default-token")
-                set("X-App", "Spotube")
+                set("X-App", "Super Song")
             }
             serializer = JsonContentSerializer()
         }
@@ -157,7 +157,7 @@ class SpotrWebSocketTest {
 
         assertEquals("wss://api.example.com/events?room=42", fakeWs.lastUrl)
         assertEquals(
-            mapOf("Authorization" to "Bearer override-token", "X-App" to "Spotube"),
+            mapOf("Authorization" to "Bearer override-token", "X-App" to "Super Song"),
             fakeWs.lastHeaders
         )
         assertEquals(WebSocketConfig(pingIntervalMillis = 15_000L, maxFrameSize = 65_536L), fakeWs.lastConfig)

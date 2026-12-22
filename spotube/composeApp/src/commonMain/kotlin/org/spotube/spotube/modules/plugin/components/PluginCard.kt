@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -152,7 +152,7 @@ internal fun PluginCard(
     }
 }
 
-/** What the plugin does, in its ability colors, then who made it: "Audio · Spotube Team". */
+/** What the plugin does, in its ability colors, then who made it: "Audio · Super Song Team". */
 @Composable
 private fun PluginRowMeta(item: PluginListItem) {
     val plugin = item.plugin

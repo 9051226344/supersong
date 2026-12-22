@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -51,10 +51,10 @@ internal fun appBaseComponents(dark: Boolean): MillenniumThemeComponents =
 
 /**
  * A theme compiled once, for both appearances, when the selection (theme or palette) changes, never during
- * composition. [SpotubeTheme] only picks the right half.
+ * composition. [Super SongTheme] only picks the right half.
  *
  * Themes that read live context (`ctx.player.*`, `ctx.env.compact`) report [needsLiveContext] and are re-evaluated by
- * `SpotubeTheme` when that context changes; every other theme never recompiles until it is replaced. Per-row
+ * `Super SongTheme` when that context changes; every other theme never recompiles until it is replaced. Per-row
  * `ctx.item.*` variants are compiled on demand and cached ([forItem]).
  */
 @Immutable

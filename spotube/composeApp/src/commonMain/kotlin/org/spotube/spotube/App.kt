@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -44,7 +44,7 @@ import org.spotube.spotube.core.navigation.navPushTransitionSpec
 import org.spotube.spotube.core.navigation.rememberNavigationState
 import org.spotube.spotube.core.navigation.toEntries
 import org.spotube.spotube.core.ui.component.LocalSharedTransitionScope
-import org.spotube.spotube.core.ui.theming.SpotubeTheme
+import org.spotube.spotube.core.ui.theming.Super SongTheme
 import org.spotube.spotube.modules.library.LibraryTab
 import org.spotube.spotube.modules.settings.SettingsRepository
 import org.spotube.spotube.modules.settings.UserSettings
@@ -230,7 +230,7 @@ fun App(
 
     // Below the navigation state, so switching languages keeps the current screen.
     AppLocaleProvider(userSettings.language) {
-        SpotubeTheme(settings = userSettings, precompiled = precompiledTheme, liveContext = themeContext) {
+        Super SongTheme(settings = userSettings, precompiled = precompiledTheme, liveContext = themeContext) {
             CompositionLocalProvider(
                 LocalSupportPrompt provides {
                     supportDialogIsReminder = false

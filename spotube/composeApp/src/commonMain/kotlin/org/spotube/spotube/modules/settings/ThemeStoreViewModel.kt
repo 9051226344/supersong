@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -490,7 +490,7 @@ class ThemeStoreViewModel(
     }
 
     private suspend fun millenniumCard(selectedId: String, palette: MillenniumPalette) = ThemeCardUi(
-        id = MILLENNIUM_ID, name = "", version = null, author = "Spotube Team", description = null, logo = null,
+        id = MILLENNIUM_ID, name = "", version = null, author = "Super Song Team", description = null, logo = null,
         isMillennium = true, swatchColor = palette.accentHex(), selected = MILLENNIUM_ID == selectedId,
         repository = MILLENNIUM_REPO, bugs = "$MILLENNIUM_REPO/issues", homepage = null, contact = null,
         license = "AGPL-3.0", licenseText = null, fontFiles = 0, icons = 0, problems = emptyList(),
@@ -519,7 +519,7 @@ class ThemeStoreViewModel(
     )
 
     private fun modernCard(selectedId: String, overrides: Map<String, String>) = ThemeCardUi(
-        id = BuiltInThemes.MODERN_ID, name = "", version = null, author = "Spotube Team", description = null, logo = null,
+        id = BuiltInThemes.MODERN_ID, name = "", version = null, author = "Super Song Team", description = null, logo = null,
         isModern = true, selected = BuiltInThemes.MODERN_ID == selectedId,
         repository = SPOTUBE_REPO, bugs = "$SPOTUBE_REPO/issues", homepage = null, contact = null,
         license = "AGPL-3.0", licenseText = null, fontFiles = 0, icons = 0, problems = emptyList(),

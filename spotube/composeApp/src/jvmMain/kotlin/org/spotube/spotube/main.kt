@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -228,7 +228,7 @@ fun main(args: Array<String>) {
                     exitApplication()
                 }
             },
-            title = "Spotube",
+            title = "Super Song",
             icon = painterResource(Res.drawable.spotube_logo),
             visible = isWindowVisible
         ) {

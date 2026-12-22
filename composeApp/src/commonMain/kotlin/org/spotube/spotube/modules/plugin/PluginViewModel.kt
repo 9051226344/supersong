@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -591,7 +591,7 @@ class PluginViewModel(
                 it.copy(discover = it.discover.copy(isLoading = true, error = null))
             }
             runCatching {
-                gitHubRepo.searchSpotubePlugins(page = 1)
+                gitHubRepo.searchSuper SongPlugins(page = 1)
             }.onSuccess { response ->
                 cancelSocialPreviewJobs()
                 _allRepos.clear()
@@ -633,7 +633,7 @@ class PluginViewModel(
                 it.copy(discover = it.discover.copy(isLoadingMore = true, error = null))
             }
             runCatching {
-                gitHubRepo.searchSpotubePlugins(page = nextPage)
+                gitHubRepo.searchSuper SongPlugins(page = nextPage)
             }.onSuccess { response ->
                 _allRepos.addAll(response.items)
                 _paginationInfo.currentPage = nextPage

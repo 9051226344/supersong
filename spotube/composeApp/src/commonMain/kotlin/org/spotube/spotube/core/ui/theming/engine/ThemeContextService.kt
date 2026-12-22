@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -51,7 +51,7 @@ fun playerThemeContext(
     ),
 )
 
-/** Publishes [playerThemeContext] for `SpotubeTheme`. */
+/** Publishes [playerThemeContext] for `Super SongTheme`. */
 class ThemeContextService(audioPlayer: AudioPlayerInterface) {
     private val scope = CoroutineScope(Dispatchers.Default + SupervisorJob())
 

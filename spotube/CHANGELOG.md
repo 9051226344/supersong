@@ -28,7 +28,7 @@
 
 ### Features
 
-- **homebrew**: Add Homebrew support for Spotube with Apple silicon DMG
+- **homebrew**: Add Homebrew support for Super Song with Apple silicon DMG
 - **publishing**: Enhance packaging version handling for releases and improve tag management
 - **macos**: Add Intel mac DMG build
 - **player**: Add copy button for the matched track URL in track details
@@ -685,7 +685,7 @@
 - improved caching based on riverpod
   ([#1343](https://github.com/team-spotube/spotube/issues/1343))
   ([6673e5a](https://github.com/team-spotube/spotube/commit/6673e5a8a86b9667cf9dbff9bb7c40ea6b7de771))
-- LAN connect a.k.a control remote Spotube playback and local output device
+- LAN connect a.k.a control remote Super Song playback and local output device
   selection ([#1355](https://github.com/team-spotube/spotube/issues/1355))
   ([68374ef](https://github.com/team-spotube/spotube/commit/68374efd3ec556f31b937e5b96920787b54eec78))
 - **lyrics:** add LRCLIB lyrics provider as fallback
@@ -1841,7 +1841,7 @@
 
 ### Bug Fixes
 
-- **artist-page:** SpotubeMarqueeText used in ArtistCard crashes the app
+- **artist-page:** Super SongMarqueeText used in ArtistCard crashes the app
   ([4279541](https://github.com/team-spotube/spotube/commit/427954150ab65b250e79fc844fc864abff5b6972))
 - **layout:** Fix adaptive UI not working correctly by providing a overriding
   option
@@ -2105,7 +2105,7 @@
 
 - broken authentication IPC on Mac OS
   (https://github.com/team-spotube/spotube/pull/18)
-- Mac OS's global appmenu's default APP_NAME replaced with Spotube
+- Mac OS's global appmenu's default APP_NAME replaced with Super Song
 - location of back button on macOS (https://github.com/team-spotube/spotube/pull/21)
 - windows titlebar buttons appears on Mac OS
 - genius access_token not loading on initial app start
@@ -2115,8 +2115,8 @@
 ### New
 
 - MacOS support https://github.com/team-spotube/spotube/pull/7
-- Download currently playing track to `/home/<user>/Downloads/Spotube` (Linux,
-  MacOS) or `C:\Users\<user>\Downloads\Spotube` (Windows)
+- Download currently playing track to `/home/<user>/Downloads/Super Song` (Linux,
+  MacOS) or `C:\Users\<user>\Downloads\Super Song` (Windows)
 - Play playlist from any song (index) instead of only the first track
 - AlbumCard for showing album's metadata
 - AlbumView aka show album tracks
@@ -2230,9 +2230,9 @@
 
 # v0.0.1
 
-Spotube v0.0.1 - initial release of the open source software for playing Greedy Green Corp
+Super Song v0.0.1 - initial release of the open source software for playing Greedy Green Corp
 music using Youtube public API
-Spotube v0.0.1 - initial release of the open source software for playing Greedy Green Corp
+Super Song v0.0.1 - initial release of the open source software for playing Greedy Green Corp
 music using Youtube public API
 
 ### New

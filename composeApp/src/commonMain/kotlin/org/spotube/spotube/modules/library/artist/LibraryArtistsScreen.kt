@@ -1,4 +1,4 @@
-/* Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+/* Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 package org.spotube.spotube.modules.library.artist

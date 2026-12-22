@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -230,7 +230,7 @@ val sharedModules = module {
         org.spotube.spotube.core.network.github.GitHubClient(
             httpClient = get<HttpClientFactory>().default,
             store = org.spotube.spotube.core.network.github.GitHubCacheStore(get<Database>().githubCacheDataStore),
-            userAgent = "Spotube/${org.spotube.spotube.AppBuildInfo.VERSION}")
+            userAgent = "Super Song/${org.spotube.spotube.AppBuildInfo.VERSION}")
     }
     single { org.spotube.spotube.modules.settings.ThemeGitHubRepository(get()) }
     single { org.spotube.spotube.modules.plugin.GitHubPluginRepository(get()) }

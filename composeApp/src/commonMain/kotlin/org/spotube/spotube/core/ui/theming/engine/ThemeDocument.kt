@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -68,7 +68,7 @@ internal sealed interface SchemaCompat {
 }
 
 internal fun checkSchemaCompat(declared: SchemaVersion, current: SchemaVersion = SchemaVersion.Current): SchemaCompat = when {
-    declared.major > current.major -> SchemaCompat.Unsupported("This theme needs a newer Spotube (it uses theme schema $declared, this app implements $current)")
+    declared.major > current.major -> SchemaCompat.Unsupported("This theme needs a newer Super Song (it uses theme schema $declared, this app implements $current)")
     declared.major < current.major -> SchemaCompat.Unsupported("This theme uses the outdated theme schema $declared (this app implements $current); ask its author to update it")
     declared.minor > current.minor -> SchemaCompat.Newer(declared)
     else -> SchemaCompat.Ok

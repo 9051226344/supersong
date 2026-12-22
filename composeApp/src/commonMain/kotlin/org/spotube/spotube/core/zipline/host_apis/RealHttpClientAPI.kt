@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -121,7 +121,7 @@ class RealHttpClientAPI : HttpClientAPI, KoinComponent {
             HttpResponse(
                 statusCode = 429,
                 headers = mapOf("Content-Type" to "application/json", "Retry-After" to e.retryAfterSeconds.toString()),
-                body = """{"message":"API rate limit exceeded (held back by Spotube)"}""",
+                body = """{"message":"API rate limit exceeded (held back by Super Song)"}""",
             )
         }
     }

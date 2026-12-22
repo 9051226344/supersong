@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -393,7 +393,7 @@ class ThemeEngineTest {
         val major = SchemaVersion.Current.major
         val (refused, why) = parseProblems("""{"schema":"${major + 1}.0.0"}""")
         assertNull(refused)
-        assertTrue(why.single().contains("newer Spotube"))
+        assertTrue(why.single().contains("newer Super Song"))
 
         val (newer, warn) = parseProblems("""{"schema":"$major.${SchemaVersion.Current.minor + 1}.0"}""")
         assertNotNull(newer)

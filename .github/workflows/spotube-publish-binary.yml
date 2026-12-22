@@ -95,8 +95,8 @@ jobs:
       - name: Download release assets
         run: |
           gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --dir release-assets \
-            --pattern 'spotube-linux-*.tar.xz' --pattern 'Spotube-windows-x86_64-setup.exe' \
-            --pattern 'Spotube-macos-apple-silicon.dmg' --pattern 'Spotube-macos-intel.dmg'
+            --pattern 'spotube-linux-*.tar.xz' --pattern 'Super Song-windows-x86_64-setup.exe' \
+            --pattern 'Super Song-macos-apple-silicon.dmg' --pattern 'Super Song-macos-intel.dmg'
 
       - name: Render packages
         env:
@@ -130,7 +130,7 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: windows-installer
-          path: release-assets/Spotube-windows-x86_64-setup.exe
+          path: release-assets/Super Song-windows-x86_64-setup.exe
 
   flathub:
     name: Flathub
@@ -205,7 +205,7 @@ jobs:
       VERSION: ${{ needs.render.outputs.version }}
       UPSTREAM: microsoft/winget-pkgs
       FORK: team-spotube/winget-pkgs
-      MANIFEST_DIR: manifests/k/KRTirtho/Spotube
+      MANIFEST_DIR: manifests/k/KRTirtho/Super Song
     steps:
       - uses: actions/download-artifact@v8
         with:
@@ -239,7 +239,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.WINGET_TOKEN }}
         run: |
-          branch="KRTirtho.Spotube-$VERSION"
+          branch="KRTirtho.Super Song-$VERSION"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "$branch"
@@ -247,10 +247,10 @@ jobs:
           cp ../packaging/winget/*.yaml "$MANIFEST_DIR/$VERSION/"
           git add "$MANIFEST_DIR/$VERSION"
           git diff --cached
-          git commit -m "New version: KRTirtho.Spotube version $VERSION"
+          git commit -m "New version: KRTirtho.Super Song version $VERSION"
           git push -u origin "$branch"
           gh pr create --repo "$UPSTREAM" --base master --head "${FORK%%/*}:$branch" \
-            --title "New version: KRTirtho.Spotube version $VERSION" \
+            --title "New version: KRTirtho.Super Song version $VERSION" \
             --body "Release notes: https://github.com/$GITHUB_REPOSITORY/releases/tag/$TAG"
 
   chocolatey:

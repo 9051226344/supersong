@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -271,7 +271,7 @@ object AppTheme {
  * context (`ctx.player.*`, `ctx.env.compact`) are re-evaluated here when that context changes.
  */
 @Composable
-fun SpotubeTheme(
+fun Super SongTheme(
     settings: UserSettings,
     precompiled: PrecompiledTheme,
     /** Live app facts exposed to JSON themes as `ctx.*`; ignored by themes that don't read them. */
@@ -321,14 +321,14 @@ fun SpotubeTheme(
 
 /** Convenience for previews and tests: compiles [theme] once (remembered) and applies it. */
 @Composable
-fun SpotubeTheme(
+fun Super SongTheme(
     settings: UserSettings,
     theme: LoadedTheme? = null,
     liveContext: Map<String, Any?> = emptyMap(),
     content: @Composable () -> Unit
 ) {
     val precompiled = remember(theme, settings.palette) { PrecompiledTheme.create(theme, settings.palette) }
-    SpotubeTheme(settings, precompiled, liveContext, content)
+    Super SongTheme(settings, precompiled, liveContext, content)
 }
 
 /** Installs [compiled] as Millennium's config plus the app's own colour, type, shape and icon tokens. */

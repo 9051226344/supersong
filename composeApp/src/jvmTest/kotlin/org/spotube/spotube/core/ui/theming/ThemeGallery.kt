@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -93,7 +93,7 @@ internal object ThemeGallery {
         out.parentFile.mkdirs()
         ImageComposeScene(1360, 820) {
             val settings = UserSettings(theme = if (dark) Theme.DARK else Theme.LIGHT)
-            SpotubeTheme(settings, org.spotube.spotube.core.ui.theming.engine.PrecompiledTheme.create(theme, settings.palette, parameters)) {
+            Super SongTheme(settings, org.spotube.spotube.core.ui.theming.engine.PrecompiledTheme.create(theme, settings.palette, parameters)) {
                 Gallery()
             }
         }.use { scene ->

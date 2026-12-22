@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -328,7 +328,7 @@ class DownloadManager(
             runCatching { fileSystem.delete(stagedPath) }
 
             // Publish public/custom downloads to Android's media library. App-private downloads
-            // are indexed by Spotube's own local media scanner and should stay out of public media.
+            // are indexed by Super Song's own local media scanner and should stay out of public media.
             val appPrivateDownload = settings.overloadedDownloadFolder.isNullOrBlank() &&
                 (settings.downloadFolderLocation == DownloadFolderLocation.APP_DATA ||
                     settings.downloadFolderLocation == DownloadFolderLocation.APP_CACHE)

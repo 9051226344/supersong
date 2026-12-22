@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -65,7 +65,7 @@ fun AppIcon(
     theme: MillenniumIconTheme = MillenniumTheme.iconTheme,
 ) {
     val override = LocalThemeIcons.current[imageVector.name]
-    // Vector overrides are applied by MillenniumIcon itself (LocalMillenniumIconResolver, set in SpotubeTheme).
+    // Vector overrides are applied by MillenniumIcon itself (LocalMillenniumIconResolver, set in Super SongTheme).
     if (override == null || override is ThemeIcon.Vector) {
         MillenniumIcon(imageVector, contentDescription, modifier, tint, state, size, alpha, tintAnimationMillis, theme)
         return

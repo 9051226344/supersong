@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -119,7 +119,7 @@ fun AppSidebar(
             ) {
                 AnimatedVisibility(visible = expanded, enter = fadeIn(), exit = fadeOut()) {
                     Text(
-                        text = "Spotube",
+                        text = "Super Song",
                         style = AppTheme.typography.headlineLarge.copy(
                             fontFamily = FontFamily(
                                 listOf(Font(Res.font.cookie_regular, weight = FontWeight.Normal))

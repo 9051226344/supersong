@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -104,7 +104,7 @@ mavenPublishing {
     )
     pom {
         name = "plugin_interfaces"
-        description = "Plugin interfaces for Spotube"
+        description = "Plugin interfaces for Super Song"
         inceptionYear = "2026"
         url = "https://github.com/team-spotube/spotube"
         licenses {
@@ -117,7 +117,7 @@ mavenPublishing {
         developers {
             developer {
                 id = "team-spotube"
-                name = "Team Spotube"
+                name = "Team Super Song"
                 url = "https://github.com/team-spotube/"
                 email = "team.spotube@proton.me"
             }

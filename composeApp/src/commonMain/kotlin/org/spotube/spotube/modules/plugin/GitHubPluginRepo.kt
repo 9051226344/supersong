@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -80,7 +80,7 @@ data class GitHubAsset(
 class GitHubPluginRepository(private val github: GitHubClient) {
     private val json = Json { ignoreUnknownKeys = true }
 
-    suspend fun searchSpotubePlugins(page: Int = 1, perPage: Int = 30, force: Boolean = false): GitHubRepoSearchResponse =
+    suspend fun searchSuper SongPlugins(page: Int = 1, perPage: Int = 30, force: Boolean = false): GitHubRepoSearchResponse =
         json.decodeFromString(
             github.get(
                 "https://api.github.com/search/repositories", GitHubTtl.SEARCH, force,

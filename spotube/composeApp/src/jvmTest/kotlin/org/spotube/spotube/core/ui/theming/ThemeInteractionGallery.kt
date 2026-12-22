@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -89,7 +89,7 @@ internal object ThemeInteractionGallery {
         out.parentFile.mkdirs()
         bounds.clear()
         ImageComposeScene(width, height) {
-            SpotubeTheme(UserSettings(theme = if (dark) Theme.DARK else Theme.LIGHT), theme = theme) {
+            Super SongTheme(UserSettings(theme = if (dark) Theme.DARK else Theme.LIGHT), theme = theme) {
                 Box(Modifier.fillMaxSize().appBackground()) { content() }
             }
         }.use { scene ->
@@ -165,7 +165,7 @@ internal object ThemeInteractionGallery {
 
     private fun themeCard(id: String, palette: org.spotube.millennium.theme.MillenniumPalette, selected: Boolean) =
         org.spotube.spotube.modules.settings.ThemeCardUi(
-            id = id, name = "", version = null, author = "Spotube Team", description = null, logo = null,
+            id = id, name = "", version = null, author = "Super Song Team", description = null, logo = null,
             isMillennium = true, swatchColor = if (palette == org.spotube.millennium.theme.MillenniumPalette.Orange) "#9A3412" else if (palette == org.spotube.millennium.theme.MillenniumPalette.Lime) "#3F6212" else "#005CB9", selected = selected, repository = null, bugs = null, homepage = null, contact = null,
             license = "AGPL-3.0", licenseText = null, fontFiles = 0, icons = 0, problems = emptyList(),
         )

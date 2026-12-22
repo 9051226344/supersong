@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -50,7 +50,7 @@ class ThemePerformanceTest {
     private fun frameMillis(theme: LoadedTheme?, frames: Int = 90): Double {
         var total = 0L
         ImageComposeScene(1000, 700) {
-            SpotubeTheme(UserSettings(theme = Theme.LIGHT), theme = theme) {
+            Super SongTheme(UserSettings(theme = Theme.LIGHT), theme = theme) {
                 LazyColumn(Modifier.fillMaxSize()) {
                     items((0 until 400).toList()) { i ->
                         MillenniumListTile(

@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -124,7 +124,7 @@ private fun writeToMediaStoreDownloads(
     val relativePath = if (targetFolder.startsWith(storageRoot)) {
         targetFolder.removePrefix(storageRoot).trim('/')
     } else {
-        "${Environment.DIRECTORY_DOWNLOADS}/Spotube"
+        "${Environment.DIRECTORY_DOWNLOADS}/Super Song"
     }
     val resolver = context.contentResolver
     val values = ContentValues().apply {

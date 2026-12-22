@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+ * Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -222,7 +222,7 @@ object PlaylistTransferCodec {
         val doc = JspfDocument(
             playlist = JspfPlaylist(
                 title = playlist.title,
-                creator = "Spotube",
+                creator = "Super Song",
                 annotation = playlist.description?.takeIf { it.isNotBlank() },
                 date = Clock.System.now().toString(),
                 track = playlist.tracks.map { t ->

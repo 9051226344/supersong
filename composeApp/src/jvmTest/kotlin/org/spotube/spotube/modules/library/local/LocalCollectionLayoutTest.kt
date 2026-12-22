@@ -1,4 +1,4 @@
-/* Copyright (C) 2026 Kingkor Roy Tirtho and Spotube Contributors
+/* Copyright (C) 2026 Kingkor Roy Tirtho and Super Song Contributors
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 package org.spotube.spotube.modules.library.local
@@ -10,7 +10,7 @@ import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.ImageComposeScene
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.use
-import org.spotube.spotube.core.ui.theming.SpotubeTheme
+import org.spotube.spotube.core.ui.theming.Super SongTheme
 import org.spotube.spotube.core.ui.theming.appBackground
 import org.spotube.spotube.modules.settings.Theme
 import org.spotube.spotube.modules.settings.UserSettings
@@ -39,7 +39,7 @@ class LocalCollectionLayoutTest {
         for (width in listOf(390, 1080)) {
             for (type in listOf("playlist", "album", "artist")) {
                 ImageComposeScene(width, 720) {
-                    SpotubeTheme(UserSettings(theme = Theme.LIGHT)) {
+                    Super SongTheme(UserSettings(theme = Theme.LIGHT)) {
                         Box(Modifier.fillMaxSize().appBackground()) {
                             LocalCollectionScreen(
                                 title = when (type) {
