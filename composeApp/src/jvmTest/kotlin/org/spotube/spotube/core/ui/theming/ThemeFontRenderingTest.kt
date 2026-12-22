@@ -45,7 +45,7 @@ class ThemeFontRenderingTest {
     private fun render(theme: LoadedTheme?, onFrame: (FontFamily?) -> Unit): ByteArray {
         var bytes = ByteArray(0)
         ImageComposeScene(300, 120) {
-            Super SongTheme(UserSettings(theme = Theme.DARK), theme = theme) {
+            SpotubeTheme(UserSettings(theme = Theme.DARK), theme = theme) {
                 val family = AppTheme.typography.bodyMedium.fontFamily
                 SideEffect { onFrame(family) }
                 BasicText("Hamburgefonstiv", style = AppTheme.typography.titleLarge)

@@ -22,7 +22,7 @@ import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.layout.boundsInRoot
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.use
-import org.spotube.spotube.core.ui.theming.Super SongTheme
+import org.spotube.spotube.core.ui.theming.SpotubeTheme
 import org.spotube.spotube.core.navigation.Navigator
 import org.spotube.spotube.core.navigation.Routes
 import org.spotube.spotube.core.navigation.TOP_LEVEL_ROUTES
@@ -108,7 +108,7 @@ class JamLayoutTest {
                 var navigationTop = Float.NaN
                 var navigationBottom = Float.NaN
                 ImageComposeScene(width, 760) {
-                    Super SongTheme(UserSettings(theme = Theme.DARK)) {
+                    SpotubeTheme(UserSettings(theme = Theme.DARK)) {
                         Column(
                             Modifier.fillMaxSize().background(MillenniumTheme.colors.background),
                             horizontalAlignment = Alignment.CenterHorizontally

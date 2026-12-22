@@ -67,7 +67,7 @@ class ThemeCustomizeGalleryTest {
             val settings = UserSettings(theme = if (dark) Theme.DARK else Theme.LIGHT)
             val modern = PrecompiledTheme.create(BuiltInThemes.loadModern("build/tmp/theme-gallery-cache"), settings.palette)
             ImageComposeScene(460, 420) {
-                Super SongTheme(settings, modern) {
+                SpotubeTheme(settings, modern) {
                     androidx.compose.foundation.layout.Box(Modifier.fillMaxSize().background(MillenniumTheme.colors.background).padding(16.dp)) {
                         ThemeCustomize(card("blue"), onSet = { _, _ -> }, onReset = {})
                     }

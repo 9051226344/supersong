@@ -271,7 +271,7 @@ object AppTheme {
  * context (`ctx.player.*`, `ctx.env.compact`) are re-evaluated here when that context changes.
  */
 @Composable
-fun Super SongTheme(
+fun SpotubeTheme(
     settings: UserSettings,
     precompiled: PrecompiledTheme,
     /** Live app facts exposed to JSON themes as `ctx.*`; ignored by themes that don't read them. */
@@ -321,14 +321,14 @@ fun Super SongTheme(
 
 /** Convenience for previews and tests: compiles [theme] once (remembered) and applies it. */
 @Composable
-fun Super SongTheme(
+fun SpotubeTheme(
     settings: UserSettings,
     theme: LoadedTheme? = null,
     liveContext: Map<String, Any?> = emptyMap(),
     content: @Composable () -> Unit
 ) {
     val precompiled = remember(theme, settings.palette) { PrecompiledTheme.create(theme, settings.palette) }
-    Super SongTheme(settings, precompiled, liveContext, content)
+    SpotubeTheme(settings, precompiled, liveContext, content)
 }
 
 /** Installs [compiled] as Millennium's config plus the app's own colour, type, shape and icon tokens. */

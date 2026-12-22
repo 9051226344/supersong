@@ -51,10 +51,10 @@ internal fun appBaseComponents(dark: Boolean): MillenniumThemeComponents =
 
 /**
  * A theme compiled once, for both appearances, when the selection (theme or palette) changes, never during
- * composition. [Super SongTheme] only picks the right half.
+ * composition. [SpotubeTheme] only picks the right half.
  *
  * Themes that read live context (`ctx.player.*`, `ctx.env.compact`) report [needsLiveContext] and are re-evaluated by
- * `Super SongTheme` when that context changes; every other theme never recompiles until it is replaced. Per-row
+ * `SpotubeTheme` when that context changes; every other theme never recompiles until it is replaced. Per-row
  * `ctx.item.*` variants are compiled on demand and cached ([forItem]).
  */
 @Immutable

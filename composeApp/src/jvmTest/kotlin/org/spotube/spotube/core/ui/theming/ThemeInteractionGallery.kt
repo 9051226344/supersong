@@ -89,7 +89,7 @@ internal object ThemeInteractionGallery {
         out.parentFile.mkdirs()
         bounds.clear()
         ImageComposeScene(width, height) {
-            Super SongTheme(UserSettings(theme = if (dark) Theme.DARK else Theme.LIGHT), theme = theme) {
+            SpotubeTheme(UserSettings(theme = if (dark) Theme.DARK else Theme.LIGHT), theme = theme) {
                 Box(Modifier.fillMaxSize().appBackground()) { content() }
             }
         }.use { scene ->

@@ -591,7 +591,7 @@ class PluginViewModel(
                 it.copy(discover = it.discover.copy(isLoading = true, error = null))
             }
             runCatching {
-                gitHubRepo.searchSuper SongPlugins(page = 1)
+                gitHubRepo.searchSpotubePlugins(page = 1)
             }.onSuccess { response ->
                 cancelSocialPreviewJobs()
                 _allRepos.clear()
@@ -633,7 +633,7 @@ class PluginViewModel(
                 it.copy(discover = it.discover.copy(isLoadingMore = true, error = null))
             }
             runCatching {
-                gitHubRepo.searchSuper SongPlugins(page = nextPage)
+                gitHubRepo.searchSpotubePlugins(page = nextPage)
             }.onSuccess { response ->
                 _allRepos.addAll(response.items)
                 _paginationInfo.currentPage = nextPage
